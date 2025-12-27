@@ -1,0 +1,2 @@
+# NEWYRPEPE
+Meme coin
